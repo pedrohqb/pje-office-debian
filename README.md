@@ -116,7 +116,10 @@ O Zulu 11 não é removido junto. Se não for usá-lo para outra coisa, remova-o
 
 ## Veja também
 
-Para ter num só lugar o PJeOffice, os drivers de token e certificado e os demais programas usados por advogados no Linux, inclusive em distribuições que não são derivadas do Debian, veja o [distrobox-adv-br](https://github.com/pedrohqb/distrobox-adv-br).
+- **PJeOffice Pro em Flatpak:** o mesmo programa do CNJ, para qualquer distribuição, está no [FlatPark](https://flatpark.org/apps/br.jus.cnj.PJeOfficePro/) (`br.jus.cnj.PJeOfficePro`), com atualização pelo Flatpak.
+- **Drivers de token e certificado:** o [Tessera](https://github.com/pedrohqb/tessera) leva os drivers SafeSign (GD Burti), SafeNet, SerproID e ePass2003, com o OpenSC embutido, ao PJeOffice Pro (deste pacote ou do FlatPark), aos navegadores e aos leitores de PDF. Ele precisa de um p11-kit 0.25.6 ou mais novo no sistema, o que deixa de fora o Debian 12 e 13, o Ubuntu 24.04 e as derivadas deles; veja a [compatibilidade do Tessera](https://github.com/pedrohqb/tessera/blob/main/docs/compatibility.md).
+- **Assinatura com certificado A1 (arquivo PFX) sem instalar nada:** a extensão [Jamegão](https://github.com/pedrohqb/jamegao), para Firefox e navegadores Chromium, entra e assina no PJe e no e-SAJ.
+- O [distrobox-adv-br](https://github.com/pedrohqb/distrobox-adv-br), que reunia tudo isso num contêiner, está em modo de manutenção e será arquivado no início de 2027. Ele continua sendo o caminho nas distribuições em que o Tessera não funciona.
 
 ## Licença
 
